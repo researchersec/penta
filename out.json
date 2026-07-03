@@ -1,0 +1,8490 @@
+[
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 48,
+        "class": "hunter",
+        "classification": "OS",
+        "player": "Bigbélly",
+        "priority": 3,
+        "time": 1781723125
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bigbélly-Spineshatter",
+    "checksum": "14866745971958418052",
+    "itemID": 30303,
+    "itemLink": "[Pattern: Belt of the Black Eagle]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723136,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 19,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1781723142
+      },
+      {
+        "amount": 5,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1781723144
+      },
+      {
+        "amount": 55,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1781723146
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Gloripally-Spineshatter",
+    "checksum": "26510796894927103310",
+    "itemID": 30022,
+    "itemLink": "[Pendant of the Perilous]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723151,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "16945411884210701671",
+    "itemID": 30664,
+    "itemLink": "[Living Root of the Wildheart]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723181,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "39102805304210701671",
+    "itemID": 30048,
+    "itemLink": "[Brighthelm of Justice]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723202,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "33712257964210701671",
+    "itemID": 30056,
+    "itemLink": "[Robe of Hateful Echoes]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723223,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Mintw",
+        "priority": 2,
+        "time": 1781723234
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Mintw-Spineshatter",
+    "checksum": "11552375083158525904",
+    "itemID": 30057,
+    "itemLink": "[Bracers of Eradication]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723239,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "73686388042107016710",
+    "itemID": 30066,
+    "itemLink": "[Tempest-Strider Boots]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723260,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 2,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Dunderwho",
+        "priority": 2,
+        "time": 1781723267
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dunderwho-Spineshatter",
+    "checksum": "15398303958867192780",
+    "itemID": 30067,
+    "itemLink": "[Velvet Boots of the Guardian]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723270,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 29,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1781723285
+      },
+      {
+        "amount": 31,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1781723286
+      },
+      {
+        "amount": 7,
+        "class": "warlock",
+        "classification": "MS",
+        "player": "Plantseed",
+        "priority": 2,
+        "time": 1781723289
+      },
+      {
+        "amount": 60,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Skiva",
+        "priority": 3,
+        "time": 1781723290
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Warrinn-Spineshatter",
+    "checksum": "22324488701118003964",
+    "itemID": 30082,
+    "itemLink": "[Talon of Azshara]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723297,
+    "winnerClass": 1
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 70,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Skiva",
+        "priority": 3,
+        "time": 1781723312
+      },
+      {
+        "amount": 98,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1781723316
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "20300756311325781253",
+    "itemID": 30079,
+    "itemLink": "[Illidari Shoulderpads]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723320,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "90229042242107016710",
+    "itemID": 30084,
+    "itemLink": "[Pauldrons of the Argent Sentinel]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723343,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 42,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1781723352
+      },
+      {
+        "amount": 50,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1781723355
+      },
+      {
+        "amount": 3,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Orgknight",
+        "priority": 3,
+        "time": 1781723355
+      },
+      {
+        "amount": 83,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1781723358
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "13923198811325781253",
+    "itemID": 30246,
+    "itemLink": "[Leggings of the Vanquished Defender]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723365,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 42,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1781723352
+      },
+      {
+        "amount": 50,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1781723355
+      },
+      {
+        "amount": 3,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Orgknight",
+        "priority": 3,
+        "time": 1781723355
+      },
+      {
+        "amount": 83,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1781723358
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Allgasnbrake-Spineshatter",
+    "checksum": "26374000338068820460",
+    "itemID": 30246,
+    "itemLink": "[Leggings of the Vanquished Defender]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723366,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 17,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1781723383
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Wargullock-Spineshatter",
+    "checksum": "13490208722050623050",
+    "itemID": 30247,
+    "itemLink": "[Leggings of the Vanquished Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781723387,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 90,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Orgknight",
+        "priority": 2,
+        "time": 1781723993
+      },
+      {
+        "amount": 59,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1781723994
+      },
+      {
+        "amount": 55,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1781723995
+      },
+      {
+        "amount": 68,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1781723996
+      },
+      {
+        "amount": 61,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Bhr",
+        "priority": 2,
+        "time": 1781723997
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Orgknight-Spineshatter",
+    "checksum": "87577598022051734040",
+    "itemID": 30106,
+    "itemLink": "[Belt of One-Hundred Deaths]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724011,
+    "winnerClass": 11
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 80,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Skiva",
+        "priority": 3,
+        "time": 1781724022
+      },
+      {
+        "amount": 14,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1781724027
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Skiva-Spineshatter",
+    "checksum": "12757510872089333223",
+    "itemID": 30663,
+    "itemLink": "[Fathom-Brooch of the Tidewalker]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724038,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 79,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1781724066
+      },
+      {
+        "amount": 72,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1781724068
+      },
+      {
+        "amount": 22,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Orgknight",
+        "priority": 3,
+        "time": 1781724075
+      },
+      {
+        "amount": 73,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Bulldorff",
+        "priority": 3,
+        "time": 1781724075
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Warrinn-Spineshatter",
+    "checksum": "21518992171118003964",
+    "itemID": 30240,
+    "itemLink": "[Gloves of the Vanquished Defender]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724085,
+    "winnerClass": 1
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 79,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1781724066
+      },
+      {
+        "amount": 72,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1781724068
+      },
+      {
+        "amount": 22,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Orgknight",
+        "priority": 3,
+        "time": 1781724075
+      },
+      {
+        "amount": 73,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Bulldorff",
+        "priority": 3,
+        "time": 1781724075
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "18289947851325781253",
+    "itemID": 30240,
+    "itemLink": "[Gloves of the Vanquished Defender]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724086,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "12286075284210701671",
+    "itemID": 30091,
+    "itemLink": "[True-Aim Stalker Bands]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724498,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 50,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Becastingmon",
+        "priority": 1,
+        "time": 1781724536
+      },
+      {
+        "amount": 25,
+        "class": "warlock",
+        "classification": "MS",
+        "player": "Plantseed",
+        "priority": 2,
+        "time": 1781724536
+      },
+      {
+        "amount": 51,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Snöboll",
+        "priority": 1,
+        "time": 1781724537
+      },
+      {
+        "amount": 70,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1781724538
+      },
+      {
+        "amount": 88,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Dunderwho",
+        "priority": 1,
+        "time": 1781724538
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dunderwho-Spineshatter",
+    "checksum": "45894471988671927800",
+    "itemID": 30244,
+    "itemLink": "[Helm of the Vanquished Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724542,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 50,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Becastingmon",
+        "priority": 1,
+        "time": 1781724536
+      },
+      {
+        "amount": 25,
+        "class": "warlock",
+        "classification": "MS",
+        "player": "Plantseed",
+        "priority": 2,
+        "time": 1781724536
+      },
+      {
+        "amount": 51,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Snöboll",
+        "priority": 1,
+        "time": 1781724537
+      },
+      {
+        "amount": 70,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1781724538
+      },
+      {
+        "amount": 88,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Dunderwho",
+        "priority": 1,
+        "time": 1781724538
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Snöboll-Spineshatter",
+    "checksum": "33573653112465321308",
+    "itemID": 30244,
+    "itemLink": "[Helm of the Vanquished Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724543,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 92,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1781724555
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Rixr-Spineshatter",
+    "checksum": "33105811433385483540",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724558,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 11,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Bulldorff",
+        "priority": 3,
+        "time": 1781724575
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bulldorff-Spineshatter",
+    "checksum": "14342669351284783609",
+    "itemID": 30111,
+    "itemLink": "[Runetotem's Mantle]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781724584,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 12,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Snöboll",
+        "priority": 3,
+        "time": 1781727151
+      },
+      {
+        "amount": 39,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1781727153
+      },
+      {
+        "amount": 9,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1781727154
+      },
+      {
+        "amount": 75,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Becastingmon",
+        "priority": 3,
+        "time": 1781727158
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Glazzxa-Spineshatter",
+    "checksum": "97553366011975525720",
+    "itemID": 30241,
+    "itemLink": "[Gloves of the Vanquished Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781727163,
+    "winnerClass": 3
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 59,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Mintw",
+        "priority": 3,
+        "time": 1781727199
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Mintw-Spineshatter",
+    "checksum": "39178100673158525904",
+    "itemID": 29949,
+    "itemLink": "[Arcanite Steam-Pistol]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781727219,
+    "winnerClass": 1
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 43,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Skiva",
+        "priority": 3,
+        "time": 1781727237
+      },
+      {
+        "amount": 86,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1781727240
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "30469150526120124630",
+    "itemID": 30248,
+    "itemLink": "[Pauldrons of the Vanquished Champion]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781727249,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 80,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1781727269
+      },
+      {
+        "amount": 65,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Becastingmon",
+        "priority": 2,
+        "time": 1781727271
+      },
+      {
+        "amount": 96,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1781727273
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Becastingmon-Spineshatter",
+    "checksum": "26757013254172642498",
+    "itemID": 30250,
+    "itemLink": "[Pauldrons of the Vanquished Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781727279,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "14927524584210701671",
+    "itemID": 30020,
+    "itemLink": "[Fire-Cord of the Magus]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781727304,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 23,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Dunphy",
+        "priority": 3,
+        "time": 1781728445
+      },
+      {
+        "amount": 23,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Kökaslöna",
+        "priority": 3,
+        "time": 1781728448
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dunphy-Spineshatter",
+    "checksum": "39967537301930418755",
+    "itemID": 29923,
+    "itemLink": "[Talisman of the Sun King]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728468,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 16,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshock",
+        "priority": 3,
+        "time": 1781728474
+      },
+      {
+        "amount": 35,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Dunphy",
+        "priority": 3,
+        "time": 1781728479
+      },
+      {
+        "amount": 24,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Áyadra",
+        "priority": 2,
+        "time": 1781728482
+      },
+      {
+        "amount": 22,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Bulldorff",
+        "priority": 3,
+        "time": 1781728486
+      },
+      {
+        "amount": 54,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1781728486
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Áyadra-Spineshatter",
+    "checksum": "14217478585625695010",
+    "itemID": 29920,
+    "itemLink": "[Phoenix-Ring of Rebirth]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728503,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1781728518
+      },
+      {
+        "amount": 19,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Becastingmon",
+        "priority": 1,
+        "time": 1781728525
+      },
+      {
+        "amount": 26,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1781728529
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Orgknight-Spineshatter",
+    "checksum": "13511327552205173404",
+    "itemID": 30183,
+    "itemLink": "[Nether Vortex]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728561,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1781728518
+      },
+      {
+        "amount": 19,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Becastingmon",
+        "priority": 1,
+        "time": 1781728525
+      },
+      {
+        "amount": 26,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1781728529
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Becastingmon-Spineshatter",
+    "checksum": "35764038454172642498",
+    "itemID": 30183,
+    "itemLink": "[Nether Vortex]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728563,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1781728518
+      },
+      {
+        "amount": 19,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Becastingmon",
+        "priority": 1,
+        "time": 1781728525
+      },
+      {
+        "amount": 26,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1781728529
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "36038607363898371970",
+    "itemID": 30183,
+    "itemLink": "[Nether Vortex]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728565,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 21,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1781728593
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "37392691872612012463",
+    "itemID": 30619,
+    "itemLink": "[Fel Reaver's Piston]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728604,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1781728629
+      },
+      {
+        "amount": 99,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Áyadra",
+        "priority": 1,
+        "time": 1781728634
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Áyadra-Spineshatter",
+    "checksum": "63869867856256950100",
+    "itemID": 30249,
+    "itemLink": "[Pauldrons of the Vanquished Defender]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728657,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 59,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Jwhynot",
+        "priority": 1,
+        "time": 1781728664
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jwhynot-Spineshatter",
+    "checksum": "34892307893463528876",
+    "itemID": 32267,
+    "itemLink": "[Boots of the Resilient]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728666,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 91,
+        "class": "rogue",
+        "classification": "OS",
+        "player": "Rixr",
+        "priority": 3,
+        "time": 1781728672
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Rixr-Spineshatter",
+    "checksum": "70968484338548354000",
+    "itemID": 29962,
+    "itemLink": "[Heartrazor]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728686,
+    "winnerClass": 4
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 62,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1781728693
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Gloripally-Spineshatter",
+    "checksum": "10102713184927103310",
+    "itemID": 29951,
+    "itemLink": "[Star-Strider Boots]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728707,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 22,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1781728718
+      },
+      {
+        "amount": 22,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Mintw",
+        "priority": 2,
+        "time": 1781728720
+      },
+      {
+        "amount": 101,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bhr",
+        "priority": 1,
+        "time": 1781728725
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "15123343492612012463",
+    "itemID": 29997,
+    "itemLink": "[Band of the Ranger-General]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728729,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "77989541242107016710",
+    "itemID": 30238,
+    "itemLink": "[Chestguard of the Vanquished Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728754,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 42,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Snöboll",
+        "priority": 1,
+        "time": 1781728761
+      },
+      {
+        "amount": 49,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1781728764
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Snöboll-Spineshatter",
+    "checksum": "28252213082465321308",
+    "itemID": 29987,
+    "itemLink": "[Gauntlets of the Sun King]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728776,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 48,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1781728785
+      },
+      {
+        "amount": 94,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Becastingmon",
+        "priority": 1,
+        "time": 1781728786
+      },
+      {
+        "amount": 29,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1781728786
+      },
+      {
+        "amount": 40,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Dunphy",
+        "priority": 1,
+        "time": 1781728786
+      },
+      {
+        "amount": 11,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1781728787
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Becastingmon-Spineshatter",
+    "checksum": "36560209774172642498",
+    "itemID": 32405,
+    "itemLink": "[Verdant Sphere]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728799,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 74,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1781728803
+      },
+      {
+        "amount": 25,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Dunphy",
+        "priority": 1,
+        "time": 1781728807
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Gloripally-Spineshatter",
+    "checksum": "20199875949271033100",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728821,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 74,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1781728803
+      },
+      {
+        "amount": 25,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Dunphy",
+        "priority": 1,
+        "time": 1781728807
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dunphy-Spineshatter",
+    "checksum": "14097762061930418755",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781728823,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 79,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Shááya",
+        "priority": 2,
+        "time": 1781729903
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Shááya-Spineshatter",
+    "checksum": "36014013222059845430",
+    "itemID": 29763,
+    "itemLink": "[Pauldrons of the Fallen Champion]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781729913,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 85,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1781729923
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "24950057621325781253",
+    "itemID": 29764,
+    "itemLink": "[Pauldrons of the Fallen Defender]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781729937,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 44,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Truckie",
+        "priority": 3,
+        "time": 1781729955
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Truckie-Spineshatter",
+    "checksum": "37364028988894206490",
+    "itemID": 30301,
+    "itemLink": "[Pattern: Belt of Natural Power]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781729963,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "16009447934210701671",
+    "itemID": 28796,
+    "itemLink": "[Malefic Mask of the Shadows]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781730029,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "11568600944210701671",
+    "itemID": 28827,
+    "itemLink": "[Gauntlets of the Dragonslayer]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781730048,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 33,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Truckie",
+        "priority": 3,
+        "time": 1781730059
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Truckie-Spineshatter",
+    "checksum": "56344261588942064900",
+    "itemID": 29766,
+    "itemLink": "[Leggings of the Fallen Champion]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781730074,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 42,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Shááya",
+        "priority": 2,
+        "time": 1781730090
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Shááya-Spineshatter",
+    "checksum": "10627924762205984543",
+    "itemID": 28823,
+    "itemLink": "[Eye of Gruul]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781730095,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 40,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Wargullock",
+        "priority": 3,
+        "time": 1781730108
+      },
+      {
+        "amount": 47,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Snöboll",
+        "priority": 3,
+        "time": 1781730119
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Wargullock-Spineshatter",
+    "checksum": "22479267562050623050",
+    "itemID": 29765,
+    "itemLink": "[Leggings of the Fallen Hero]",
+    "received": true,
+    "softresID": "8fobe7",
+    "timestamp": 1781730127,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 5,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782069300
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Harkshocktu-Spineshatter",
+    "checksum": "76601050230487474850",
+    "itemID": 32516,
+    "itemLink": "[Wraps of Purification]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069309,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 88,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782069315
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Harkshocktu-Spineshatter",
+    "checksum": "45920807730487474850",
+    "itemID": 30055,
+    "itemLink": "[Shoulderpads of the Stranger]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069318,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 87,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782069327
+      },
+      {
+        "amount": 56,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Jwizzle",
+        "priority": 3,
+        "time": 1782069330
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jwizzle-Spineshatter",
+    "checksum": "35307997324515674980",
+    "itemID": 30629,
+    "itemLink": "[Scarab of Displacement]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069337,
+    "winnerClass": 11
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 51,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Shááya",
+        "priority": 3,
+        "time": 1782069357
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Shááya-Spineshatter",
+    "checksum": "18501028263789904978",
+    "itemID": 30023,
+    "itemLink": "[Totem of the Maelstrom]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069360,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 55,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782069371
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "39873099586848602040",
+    "itemID": 33054,
+    "itemLink": "[The Seal of Danzalar]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069389,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 73,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Jerrwhistle",
+        "priority": 2,
+        "time": 1782069447
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jerrwhistle-Spineshatter",
+    "checksum": "92158524420914054870",
+    "itemID": 30062,
+    "itemLink": "[Grove-Bands of Remulos]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069451,
+    "winnerClass": 11
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 87,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Háegstrom",
+        "priority": 3,
+        "time": 1782069479
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Háegstrom-Spineshatter",
+    "checksum": "65329993893657630900",
+    "itemID": 30058,
+    "itemLink": "[Mallet of the Tides]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069483,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 62,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Háegstrom",
+        "priority": 1,
+        "time": 1782069490
+      },
+      {
+        "amount": 82,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782069494
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vuny-Spineshatter",
+    "checksum": "43299850199396444200",
+    "itemID": 30082,
+    "itemLink": "[Talon of Azshara]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069504,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 74,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Hhz",
+        "priority": 3,
+        "time": 1782069522
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Hhz-Spineshatter",
+    "checksum": "29206189044259714855",
+    "itemID": 30079,
+    "itemLink": "[Illidari Shoulderpads]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069532,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "18823675261499654803",
+    "itemID": 30085,
+    "itemLink": "[Mantle of the Tireless Tracker]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069563,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 61,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Hhz",
+        "priority": 1,
+        "time": 1782069571
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Hhz-Spineshatter",
+    "checksum": "31651198854259714855",
+    "itemID": 30246,
+    "itemLink": "[Leggings of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782069583,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 62,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Strungol",
+        "priority": 1,
+        "time": 1782070221
+      },
+      {
+        "amount": 28,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Vandals",
+        "priority": 1,
+        "time": 1782070223
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Strungol-Spineshatter",
+    "checksum": "13223811765654330000",
+    "itemID": 30281,
+    "itemLink": "[Pattern: Belt of the Long Road]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782070231,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 88,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Bacbac",
+        "priority": 2,
+        "time": 1782070884
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bacbac-Spineshatter",
+    "checksum": "40750013243438808034",
+    "itemID": 30247,
+    "itemLink": "[Leggings of the Vanquished Hero]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782070890,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782070902
+      },
+      {
+        "amount": 93,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782070905
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vuny-Spineshatter",
+    "checksum": "27757210699396444200",
+    "itemID": 30101,
+    "itemLink": "[Bloodsea Brigand's Vest]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782070910,
+    "winnerClass": 4
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 94,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782070924
+      },
+      {
+        "amount": 37,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782070925
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vuny-Spineshatter",
+    "checksum": "35200477399939644420",
+    "itemID": 30245,
+    "itemLink": "[Leggings of the Vanquished Champion]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782070928,
+    "winnerClass": 4
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 91,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Longsunzhao",
+        "priority": 1,
+        "time": 1782071777
+      },
+      {
+        "amount": 67,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Eplepai",
+        "priority": 1,
+        "time": 1782071781
+      },
+      {
+        "amount": 47,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ampersand",
+        "priority": 1,
+        "time": 1782071784
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Longsunzhao-Spineshatter",
+    "checksum": "90539707660512443000",
+    "itemID": 30095,
+    "itemLink": "[Fang of the Leviathan]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782071799,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "29751703311499654803",
+    "itemID": 30241,
+    "itemLink": "[Gloves of the Vanquished Hero]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782071840,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 37,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Vandals",
+        "priority": 3,
+        "time": 1782072240
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vandals-Spineshatter",
+    "checksum": "10135452224146697596",
+    "itemID": 30240,
+    "itemLink": "[Gloves of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072248,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 41,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Rixpala",
+        "priority": 2,
+        "time": 1782072429
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Rixpala-Spineshatter",
+    "checksum": "22670899552955733827",
+    "itemID": 30321,
+    "itemLink": "[Plans: Belt of the Guardian]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072437,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 53,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Bacbac",
+        "priority": 1,
+        "time": 1782072461
+      },
+      {
+        "amount": 18,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782072465
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bacbac-Spineshatter",
+    "checksum": "20213231363438808034",
+    "itemID": 30105,
+    "itemLink": "[Serpent Spine Longbow]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072485,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 42,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Vandals",
+        "priority": 1,
+        "time": 1782072738
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vandals-Spineshatter",
+    "checksum": "49308594541466975960",
+    "itemID": 30109,
+    "itemLink": "[Ring of Endless Coils]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072750,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 9,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Vandals",
+        "priority": 3,
+        "time": 1782072762
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vandals-Spineshatter",
+    "checksum": "10787100904146697596",
+    "itemID": 30243,
+    "itemLink": "[Helm of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072772,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 22,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782072781
+      },
+      {
+        "amount": 45,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782072781
+      },
+      {
+        "amount": 56,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Ampersand",
+        "priority": 2,
+        "time": 1782072784
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ampersand-Spineshatter",
+    "checksum": "28207137139824880440",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072794,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 22,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782072781
+      },
+      {
+        "amount": 45,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782072781
+      },
+      {
+        "amount": 56,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Ampersand",
+        "priority": 2,
+        "time": 1782072784
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Emokniv-Spineshatter",
+    "checksum": "98031410239420637110",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072795,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 55,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Hhz",
+        "priority": 3,
+        "time": 1782072812
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Hhz-Spineshatter",
+    "checksum": "31013692104259714855",
+    "itemID": 29922,
+    "itemLink": "[Band of Al'ar]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072833,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "41171257011499654803",
+    "itemID": 30448,
+    "itemLink": "[Talon of Al'ar]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072851,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 39,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782072873
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "32329037468486020400",
+    "itemID": 30619,
+    "itemLink": "[Fel Reaver's Piston]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782072880,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 62,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782074499
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Harkshocktu-Spineshatter",
+    "checksum": "24596227603048747485",
+    "itemID": 29921,
+    "itemLink": "[Fire Crest Breastplate]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074512,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 93,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Minthu",
+        "priority": 2,
+        "time": 1782074518
+      },
+      {
+        "amount": 29,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Zugortvå",
+        "priority": 2,
+        "time": 1782074519
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Minthu-Spineshatter",
+    "checksum": "26884602926233429550",
+    "itemID": 30250,
+    "itemLink": "[Pauldrons of the Vanquished Hero]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074530,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 100,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Strungol",
+        "priority": 1,
+        "time": 1782074533
+      },
+      {
+        "amount": 91,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Háegstrom",
+        "priority": 1,
+        "time": 1782074534
+      },
+      {
+        "amount": 76,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Grundyy",
+        "priority": 1,
+        "time": 1782074538
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Háegstrom-Spineshatter",
+    "checksum": "37019740179365763090",
+    "itemID": 30249,
+    "itemLink": "[Pauldrons of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074548,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 100,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Strungol",
+        "priority": 1,
+        "time": 1782074533
+      },
+      {
+        "amount": 91,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Háegstrom",
+        "priority": 1,
+        "time": 1782074534
+      },
+      {
+        "amount": 76,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Grundyy",
+        "priority": 1,
+        "time": 1782074538
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Strungol-Spineshatter",
+    "checksum": "11504774481765654330",
+    "itemID": 30249,
+    "itemLink": "[Pauldrons of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074549,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 22,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jebacica",
+        "priority": 2,
+        "time": 1782074557
+      },
+      {
+        "amount": 56,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Shááya",
+        "priority": 1,
+        "time": 1782074559
+      },
+      {
+        "amount": 47,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Estice",
+        "priority": 2,
+        "time": 1782074569
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Shááya-Spineshatter",
+    "checksum": "20717117213789904978",
+    "itemID": 30030,
+    "itemLink": "[Girdle of Fallen Stars]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074571,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 62,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Estice",
+        "priority": 2,
+        "time": 1782074577
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "21599560768486020400",
+    "itemID": 29965,
+    "itemLink": "[Girdle of the Righteous Path]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074590,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 33,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Longsunzhao",
+        "priority": 1,
+        "time": 1782074596
+      },
+      {
+        "amount": 87,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Eplepai",
+        "priority": 1,
+        "time": 1782074597
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Eplepai-Spineshatter",
+    "checksum": "70290235037692181860",
+    "itemID": 29982,
+    "itemLink": "[Wand of the Forgotten Star]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074609,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "94629762114996548030",
+    "itemID": 29962,
+    "itemLink": "[Heartrazor]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074629,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 91,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782074636
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "25249623716848602040",
+    "itemID": 30028,
+    "itemLink": "[Seventh Ring of the Tirisfalen]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074648,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 31,
+        "class": "priest",
+        "classification": "MS",
+        "player": "Strungol",
+        "priority": 2,
+        "time": 1782074654
+      },
+      {
+        "amount": 3,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Hhz",
+        "priority": 1,
+        "time": 1782074658
+      },
+      {
+        "amount": 57,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Vandals",
+        "priority": 3,
+        "time": 1782074662
+      },
+      {
+        "amount": 30,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Grundyy",
+        "priority": 1,
+        "time": 1782074664
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Grundyy-Spineshatter",
+    "checksum": "25601222812946706236",
+    "itemID": 30237,
+    "itemLink": "[Chestguard of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074675,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 31,
+        "class": "priest",
+        "classification": "MS",
+        "player": "Strungol",
+        "priority": 2,
+        "time": 1782074654
+      },
+      {
+        "amount": 3,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Hhz",
+        "priority": 1,
+        "time": 1782074658
+      },
+      {
+        "amount": 57,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Vandals",
+        "priority": 3,
+        "time": 1782074662
+      },
+      {
+        "amount": 30,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Grundyy",
+        "priority": 1,
+        "time": 1782074664
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Strungol-Spineshatter",
+    "checksum": "20699367451765654330",
+    "itemID": 30237,
+    "itemLink": "[Chestguard of the Vanquished Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074677,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 76,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Ampersand",
+        "priority": 3,
+        "time": 1782074688
+      },
+      {
+        "amount": 28,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782074691
+      },
+      {
+        "amount": 36,
+        "class": "hunter",
+        "classification": "OS",
+        "player": "Bacbac",
+        "priority": 3,
+        "time": 1782074695
+      },
+      {
+        "amount": 23,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782074695
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ampersand-Spineshatter",
+    "checksum": "19139806879824880440",
+    "itemID": 29993,
+    "itemLink": "[Twinblade of the Phoenix]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074706,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 40,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jebacica",
+        "priority": 2,
+        "time": 1782074717
+      },
+      {
+        "amount": 20,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Shááya",
+        "priority": 1,
+        "time": 1782074721
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jebacica-Spineshatter",
+    "checksum": "13830982283973603390",
+    "itemID": 29991,
+    "itemLink": "[Sunhawk Leggings]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074730,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 53,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Strungol",
+        "priority": 1,
+        "time": 1782074737
+      },
+      {
+        "amount": 77,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Zugortvå",
+        "priority": 2,
+        "time": 1782074738
+      },
+      {
+        "amount": 101,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Estice",
+        "priority": 1,
+        "time": 1782074738
+      },
+      {
+        "amount": 90,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Shááya",
+        "priority": 1,
+        "time": 1782074738
+      },
+      {
+        "amount": 60,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Longsunzhao",
+        "priority": 1,
+        "time": 1782074739
+      },
+      {
+        "amount": 55,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Bacbac",
+        "priority": 1,
+        "time": 1782074742
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "20510794056848602040",
+    "itemID": 32405,
+    "itemLink": "[Verdant Sphere]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074750,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 15,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782074760
+      },
+      {
+        "amount": 41,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782074762
+      },
+      {
+        "amount": 14,
+        "class": "rogue",
+        "classification": "OS",
+        "player": "Vuny",
+        "priority": 3,
+        "time": 1782074762
+      },
+      {
+        "amount": 89,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Estice",
+        "priority": 1,
+        "time": 1782074762
+      },
+      {
+        "amount": 45,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Estice",
+        "priority": 1,
+        "time": 1782074764
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "63830383168486020400",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782074774,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 47,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Háegstrom",
+        "priority": 1,
+        "time": 1782075528
+      },
+      {
+        "amount": 93,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Vandals",
+        "priority": 1,
+        "time": 1782075529
+      },
+      {
+        "amount": 31,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Rixpala",
+        "priority": 1,
+        "time": 1782075530
+      },
+      {
+        "amount": 65,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Jerrwhistle",
+        "priority": 1,
+        "time": 1782075530
+      },
+      {
+        "amount": 95,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782075530
+      },
+      {
+        "amount": 91,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ampersand",
+        "priority": 1,
+        "time": 1782075530
+      },
+      {
+        "amount": 34,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782075531
+      },
+      {
+        "amount": 16,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782075531
+      },
+      {
+        "amount": 39,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Minthu",
+        "priority": 2,
+        "time": 1782075532
+      },
+      {
+        "amount": 47,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782075532
+      },
+      {
+        "amount": 80,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Grundyy",
+        "priority": 1,
+        "time": 1782075534
+      },
+      {
+        "amount": 90,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ien",
+        "priority": 1,
+        "time": 1782075537
+      },
+      {
+        "amount": 54,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Longsunzhao",
+        "priority": 1,
+        "time": 1782075538
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Emokniv-Spineshatter",
+    "checksum": "29384824843942063711",
+    "itemID": 28830,
+    "itemLink": "[Dragonspine Trophy]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782075543,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782075558
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Rixpala-Spineshatter",
+    "checksum": "67094956029557338270",
+    "itemID": 28802,
+    "itemLink": "[Bloodmaw Magus-Blade]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782075578,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 11,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782075603
+      },
+      {
+        "amount": 96,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Boegknollarn",
+        "priority": 3,
+        "time": 1782075605
+      },
+      {
+        "amount": 37,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782075606
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Boegknollarn-Spineshatter",
+    "checksum": "21208989001236359673",
+    "itemID": 29763,
+    "itemLink": "[Pauldrons of the Fallen Champion]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782075617,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 69,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Hhz",
+        "priority": 3,
+        "time": 1782075625
+      },
+      {
+        "amount": 78,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Zugortvå",
+        "priority": 2,
+        "time": 1782075627
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Zugortvå-Spineshatter",
+    "checksum": "77185361824103917210",
+    "itemID": 28799,
+    "itemLink": "[Belt of Divine Inspiration]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782075642,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 70,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Jerrwhistle",
+        "priority": 2,
+        "time": 1782075648
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jerrwhistle-Spineshatter",
+    "checksum": "31356290912091405487",
+    "itemID": 29767,
+    "itemLink": "[Leggings of the Fallen Defender]",
+    "received": true,
+    "softresID": "d6tu7b",
+    "timestamp": 1782075662,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 95,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1782325257
+      },
+      {
+        "amount": 37,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1782325257
+      },
+      {
+        "amount": 100,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Gloripally",
+        "priority": 1,
+        "time": 1782325258
+      },
+      {
+        "amount": 5,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1782325270
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Gloripally-Spineshatter",
+    "checksum": "32499524401077194870",
+    "itemID": 30055,
+    "itemLink": "[Shoulderpads of the Stranger]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782325273,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 3,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Estice",
+        "priority": 2,
+        "time": 1782325564
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Estice-Spineshatter",
+    "checksum": "25150177984147104970",
+    "itemID": 30063,
+    "itemLink": "[Libram of Absolute Truth]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782325571,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 82,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782325601
+      },
+      {
+        "amount": 29,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1782325603
+      },
+      {
+        "amount": 100,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782325604
+      },
+      {
+        "amount": 18,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Snöboll",
+        "priority": 3,
+        "time": 1782325606
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Plantseed-Spineshatter",
+    "checksum": "68048760531290723690",
+    "itemID": 30049,
+    "itemLink": "[Fathomstone]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782325607,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 56,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1782325616
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Rixr-Spineshatter",
+    "checksum": "28841986884248524801",
+    "itemID": 30052,
+    "itemLink": "[Ring of Lethality]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782325618,
+    "winnerClass": 4
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 14,
+        "class": "warlock",
+        "classification": "MS",
+        "player": "Plantseed",
+        "priority": 2,
+        "time": 1782326006
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Plantseed-Spineshatter",
+    "checksum": "11217803831290723690",
+    "itemID": 30620,
+    "itemLink": "[Spyglass of the Hidden Fleet]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782326020,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 50,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1782326346
+      },
+      {
+        "amount": 40,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782326349
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Rixr-Spineshatter",
+    "checksum": "31827166624248524801",
+    "itemID": 30082,
+    "itemLink": "[Talon of Azshara]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782326353,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 56,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Mintw",
+        "priority": 3,
+        "time": 1782328636
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Mintw-Spineshatter",
+    "checksum": "22307899525931333970",
+    "itemID": 30061,
+    "itemLink": "[Ancestral Ring of Conquest]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328643,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "33178775981645309164",
+    "itemID": 30065,
+    "itemLink": "[Glowing Breastplate of Truth]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328667,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "20666820816453091640",
+    "itemID": 30084,
+    "itemLink": "[Pauldrons of the Argent Sentinel]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328707,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 86,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Bulldorff",
+        "priority": 3,
+        "time": 1782328714
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bulldorff-Spineshatter",
+    "checksum": "25965533827010206800",
+    "itemID": 30075,
+    "itemLink": "[Gnarled Chestpiece of the Ancients]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328731,
+    "winnerClass": 11
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 70,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782328748
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "66379058036701229350",
+    "itemID": 30247,
+    "itemLink": "[Leggings of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328756,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 47,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Hhz",
+        "priority": 3,
+        "time": 1782328768
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Hhz-Spineshatter",
+    "checksum": "10047334373426992330",
+    "itemID": 30246,
+    "itemLink": "[Leggings of the Vanquished Defender]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328785,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 64,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Snöboll",
+        "priority": 1,
+        "time": 1782328792
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Snöboll-Spineshatter",
+    "checksum": "23290498584194896104",
+    "itemID": 30626,
+    "itemLink": "[Sextant of Unstable Currents]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328804,
+    "winnerClass": 8
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 53,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Snöboll",
+        "priority": 3,
+        "time": 1782328821
+      },
+      {
+        "amount": 97,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782328823
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Plantseed-Spineshatter",
+    "checksum": "34762987453129072369",
+    "itemID": 30241,
+    "itemLink": "[Gloves of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328828,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 32,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Hhz",
+        "priority": 3,
+        "time": 1782328846
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Hhz-Spineshatter",
+    "checksum": "32801063123426992330",
+    "itemID": 30240,
+    "itemLink": "[Gloves of the Vanquished Defender]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328852,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 69,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782328858
+      },
+      {
+        "amount": 94,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Jwhynot",
+        "priority": 2,
+        "time": 1782328858
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jwhynot-Spineshatter",
+    "checksum": "78684991630785380200",
+    "itemID": 30096,
+    "itemLink": "[Girdle of the Invulnerable]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782328871,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 38,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782329382
+      },
+      {
+        "amount": 35,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782329389
+      },
+      {
+        "amount": 40,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782329391
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "10122599673670122935",
+    "itemID": 30107,
+    "itemLink": "[Vestments of the Sea-Witch]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782329393,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 55,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Dogsitter",
+        "priority": 1,
+        "time": 1782329397
+      },
+      {
+        "amount": 25,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782329399
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dogsitter-Spineshatter",
+    "checksum": "87963036382902688200",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782329401,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 37,
+        "class": "warlock",
+        "classification": "MS",
+        "player": "Plantseed",
+        "priority": 2,
+        "time": 1782329944
+      },
+      {
+        "amount": 18,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782329944
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Glazzxa-Spineshatter",
+    "checksum": "23423329268125617280",
+    "itemID": 30244,
+    "itemLink": "[Helm of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782329956,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1782330904
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Harkshock-Spineshatter",
+    "checksum": "33197339841417904683",
+    "itemID": 30239,
+    "itemLink": "[Gloves of the Vanquished Champion]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782331002,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 45,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782331025
+      },
+      {
+        "amount": 24,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Bulldorff",
+        "priority": 3,
+        "time": 1782331031
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Allgasnbrake-Spineshatter",
+    "checksum": "41492158672792200505",
+    "itemID": 30243,
+    "itemLink": "[Helm of the Vanquished Defender]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782331038,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "28121606616453091640",
+    "itemID": 30102,
+    "itemLink": "[Krakken-Heart Breastplate]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782331061,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 10,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782331809
+      },
+      {
+        "amount": 40,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Bigbélly",
+        "priority": 2,
+        "time": 1782331810
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bigbélly-Spineshatter",
+    "checksum": "86391217943736511000",
+    "itemID": 29948,
+    "itemLink": "[Claw of the Phoenix]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782331837,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "38989770591645309164",
+    "itemID": 29921,
+    "itemLink": "[Fire Crest Breastplate]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782331857,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 1,
+        "class": "hunter",
+        "classification": "OS",
+        "player": "Bigbélly",
+        "priority": 3,
+        "time": 1782331866
+      },
+      {
+        "amount": 48,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Dogsitter",
+        "priority": 2,
+        "time": 1782331867
+      },
+      {
+        "amount": 85,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Harkshock",
+        "priority": 2,
+        "time": 1782331874
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Harkshock-Spineshatter",
+    "checksum": "33350010361417904683",
+    "itemID": 29924,
+    "itemLink": "[Netherbane]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782331876,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 56,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782332018
+      },
+      {
+        "amount": 86,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1782332020
+      },
+      {
+        "amount": 96,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Beleif",
+        "priority": 2,
+        "time": 1782332021
+      },
+      {
+        "amount": 38,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782332027
+      },
+      {
+        "amount": 87,
+        "class": "priest",
+        "classification": "MS",
+        "player": "Hhz",
+        "priority": 2,
+        "time": 1782332028
+      },
+      {
+        "amount": 79,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782332029
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Beleif-Spineshatter",
+    "checksum": "84595187843266545900",
+    "itemID": 30280,
+    "itemLink": "[Pattern: Belt of Blasting]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782332032,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "15253519164530916400",
+    "itemID": 30020,
+    "itemLink": "[Fire-Cord of the Magus]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782332349,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 86,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Jwhynot",
+        "priority": 2,
+        "time": 1782332499
+      },
+      {
+        "amount": 32,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782332503
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jwhynot-Spineshatter",
+    "checksum": "23531347843078538020",
+    "itemID": 30028,
+    "itemLink": "[Seventh Ring of the Tirisfalen]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782332514,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 94,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782332521
+      },
+      {
+        "amount": 5,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Zugortvå",
+        "priority": 2,
+        "time": 1782332522
+      },
+      {
+        "amount": 17,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782332527
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Zugortvå-Spineshatter",
+    "checksum": "59315154415776691960",
+    "itemID": 30250,
+    "itemLink": "[Pauldrons of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782332535,
+    "winnerClass": 8
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 94,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782332521
+      },
+      {
+        "amount": 5,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Zugortvå",
+        "priority": 2,
+        "time": 1782332522
+      },
+      {
+        "amount": 17,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782332527
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "17456576173670122935",
+    "itemID": 30250,
+    "itemLink": "[Pauldrons of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782332537,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 94,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782332521
+      },
+      {
+        "amount": 5,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Zugortvå",
+        "priority": 2,
+        "time": 1782332522
+      },
+      {
+        "amount": 17,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782332527
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Plantseed-Spineshatter",
+    "checksum": "18191196373129072369",
+    "itemID": 30250,
+    "itemLink": "[Pauldrons of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782332538,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 75,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782333541
+      },
+      {
+        "amount": 21,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1782333543
+      },
+      {
+        "amount": 1,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Bigbélly",
+        "priority": 1,
+        "time": 1782333550
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Wargullock-Spineshatter",
+    "checksum": "38779264274115038752",
+    "itemID": 30183,
+    "itemLink": "[Nether Vortex]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333568,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 75,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782333541
+      },
+      {
+        "amount": 21,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1782333543
+      },
+      {
+        "amount": 1,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Bigbélly",
+        "priority": 1,
+        "time": 1782333550
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Gloripally-Spineshatter",
+    "checksum": "33751892081077194870",
+    "itemID": 30183,
+    "itemLink": "[Nether Vortex]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333572,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 30,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Glazzxa",
+        "priority": 2,
+        "time": 1782333600
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Glazzxa-Spineshatter",
+    "checksum": "18710634988125617280",
+    "itemID": 29985,
+    "itemLink": "[Void Reaver Greaves]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333613,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 11,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Bigbélly",
+        "priority": 2,
+        "time": 1782333624
+      },
+      {
+        "amount": 81,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782333626
+      },
+      {
+        "amount": 3,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Bigbélly",
+        "priority": 1,
+        "time": 1782333628
+      },
+      {
+        "amount": 30,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1782333630
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Glazzxa-Spineshatter",
+    "checksum": "42451373188125617280",
+    "itemID": 29966,
+    "itemLink": "[Vambraces of Ending]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333638,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 45,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Skiva",
+        "priority": 2,
+        "time": 1782333650
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Skiva-Spineshatter",
+    "checksum": "15526436503818908019",
+    "itemID": 29976,
+    "itemLink": "[Worldstorm Gauntlets]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333656,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 55,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Wargullock",
+        "priority": 3,
+        "time": 1782333664
+      },
+      {
+        "amount": 30,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782333665
+      },
+      {
+        "amount": 61,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782333672
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Wargullock-Spineshatter",
+    "checksum": "13318660744115038752",
+    "itemID": 30449,
+    "itemLink": "[Void Star Talisman]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333680,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 61,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782333686
+      },
+      {
+        "amount": 85,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Jwhynot",
+        "priority": 3,
+        "time": 1782333689
+      },
+      {
+        "amount": 80,
+        "class": "rogue",
+        "classification": "MS",
+        "player": "Rixr",
+        "priority": 2,
+        "time": 1782333690
+      },
+      {
+        "amount": 40,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1782333693
+      },
+      {
+        "amount": 11,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1782333694
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Truckie-Spineshatter",
+    "checksum": "22316719605044298050",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333702,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 61,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782333686
+      },
+      {
+        "amount": 85,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Jwhynot",
+        "priority": 3,
+        "time": 1782333689
+      },
+      {
+        "amount": 80,
+        "class": "rogue",
+        "classification": "MS",
+        "player": "Rixr",
+        "priority": 2,
+        "time": 1782333690
+      },
+      {
+        "amount": 40,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1782333693
+      },
+      {
+        "amount": 11,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1782333694
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Rixr-Spineshatter",
+    "checksum": "43621310342485248010",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333705,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 56,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782333718
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Plantseed-Spineshatter",
+    "checksum": "18228323931290723690",
+    "itemID": 30238,
+    "itemLink": "[Chestguard of the Vanquished Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333724,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 22,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Hhz",
+        "priority": 1,
+        "time": 1782333731
+      },
+      {
+        "amount": 54,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Bulldorff",
+        "priority": 1,
+        "time": 1782333731
+      },
+      {
+        "amount": 76,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782333732
+      },
+      {
+        "amount": 32,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782333732
+      },
+      {
+        "amount": 96,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1782333733
+      },
+      {
+        "amount": 94,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782333736
+      },
+      {
+        "amount": 21,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Wargullock",
+        "priority": 1,
+        "time": 1782333739
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Truckie-Spineshatter",
+    "checksum": "65110170504429805000",
+    "itemID": 32405,
+    "itemLink": "[Verdant Sphere]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333744,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 96,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782333756
+      },
+      {
+        "amount": 47,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Hhz",
+        "priority": 3,
+        "time": 1782333764
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "17084769031908804302",
+    "itemID": 29987,
+    "itemLink": "[Gauntlets of the Sun King]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333769,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 84,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782333785
+      },
+      {
+        "amount": 14,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1782333879
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Harkshock-Spineshatter",
+    "checksum": "35125441941417904683",
+    "itemID": 29996,
+    "itemLink": "[Rod of the Sun King]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782333882,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "37557758881645309164",
+    "itemID": 29764,
+    "itemLink": "[Pauldrons of the Fallen Defender]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334721,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 9,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782334727
+      },
+      {
+        "amount": 23,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Estice",
+        "priority": 3,
+        "time": 1782334734
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "28418792151908804302",
+    "itemID": 29763,
+    "itemLink": "[Pauldrons of the Fallen Champion]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334741,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "12690912616453091640",
+    "itemID": 28801,
+    "itemLink": "[Maulgar's Warhelm]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334759,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 52,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Snöboll",
+        "priority": 3,
+        "time": 1782334767
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Snöboll-Spineshatter",
+    "checksum": "13670088664194896104",
+    "itemID": 29765,
+    "itemLink": "[Leggings of the Fallen Hero]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334787,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "24267079061645309164",
+    "itemID": 29767,
+    "itemLink": "[Leggings of the Fallen Defender]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334821,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "36110702461645309164",
+    "itemID": 28827,
+    "itemLink": "[Gauntlets of the Dragonslayer]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334842,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 73,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782334845
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "36942277091908804302",
+    "itemID": 28810,
+    "itemLink": "[Windshear Boots]",
+    "received": true,
+    "softresID": "qmoqd8",
+    "timestamp": 1782334864,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 93,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782672731
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Harkshocktu-Spineshatter",
+    "checksum": "31181736561014188971",
+    "itemID": 30047,
+    "itemLink": "[Blackfathom Warbands]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672744,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 88,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782672748
+      },
+      {
+        "amount": 41,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1782672753
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "27323774342816222651",
+    "itemID": 30050,
+    "itemLink": "[Boots of the Shifting Nightmare]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672766,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 41,
+        "class": "hunter",
+        "classification": "OS",
+        "player": "Minthu",
+        "priority": 3,
+        "time": 1782672781
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Minthu-Spineshatter",
+    "checksum": "12081948892295743369",
+    "itemID": 30054,
+    "itemLink": "[Ranger-General's Chestguard]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672803,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 28,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Rixpala",
+        "priority": 1,
+        "time": 1782672808
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Rixpala-Spineshatter",
+    "checksum": "12143592495143140660",
+    "itemID": 30057,
+    "itemLink": "[Bracers of Eradication]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672813,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "25311033133760063592",
+    "itemID": 30065,
+    "itemLink": "[Glowing Breastplate of Truth]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672841,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "20050807813760063592",
+    "itemID": 30665,
+    "itemLink": "[Earring of Soulful Meditation]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672866,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "35064765723760063592",
+    "itemID": 30027,
+    "itemLink": "[Boots of Courage Unending]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672872,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 61,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Rixpala",
+        "priority": 1,
+        "time": 1782672877
+      },
+      {
+        "amount": 2,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Bhr",
+        "priority": 2,
+        "time": 1782672880
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Rixpala-Spineshatter",
+    "checksum": "14792139955143140660",
+    "itemID": 30098,
+    "itemLink": "[Razor-Scale Battlecloak]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672894,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 99,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Háegstrom",
+        "priority": 3,
+        "time": 1782672906
+      },
+      {
+        "amount": 91,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Jwizzle",
+        "priority": 3,
+        "time": 1782672906
+      },
+      {
+        "amount": 93,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Ampersand",
+        "priority": 3,
+        "time": 1782672911
+      },
+      {
+        "amount": 10,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782672912
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ampersand-Spineshatter",
+    "checksum": "32453865222654888458",
+    "itemID": 30083,
+    "itemLink": "[Ring of Sundered Souls]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672930,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 55,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Becastingmon",
+        "priority": 3,
+        "time": 1782672936
+      },
+      {
+        "amount": 64,
+        "class": "mage",
+        "classification": "OS",
+        "player": "Frnzy",
+        "priority": 3,
+        "time": 1782672937
+      },
+      {
+        "amount": 75,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Bhr",
+        "priority": 2,
+        "time": 1782672938
+      },
+      {
+        "amount": 78,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Longsunzhao",
+        "priority": 3,
+        "time": 1782672941
+      },
+      {
+        "amount": 33,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782672942
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Longsunzhao-Spineshatter",
+    "checksum": "38196361762865533219",
+    "itemID": 30008,
+    "itemLink": "[Pendant of the Lost Ages]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672951,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 52,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782672959
+      },
+      {
+        "amount": 46,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782672959
+      },
+      {
+        "amount": 79,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782672960
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Emokniv-Spineshatter",
+    "checksum": "15051882611500643950",
+    "itemID": 30245,
+    "itemLink": "[Leggings of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672964,
+    "winnerClass": 4
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 52,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782672959
+      },
+      {
+        "amount": 46,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782672959
+      },
+      {
+        "amount": 79,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782672960
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Arkhaal-Spineshatter",
+    "checksum": "28286635243902211580",
+    "itemID": 30245,
+    "itemLink": "[Leggings of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672966,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 47,
+        "class": "priest",
+        "classification": "MS",
+        "player": "Strungol",
+        "priority": 2,
+        "time": 1782672974
+      },
+      {
+        "amount": 42,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1782672977
+      },
+      {
+        "amount": 14,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1782672981
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Strungol-Spineshatter",
+    "checksum": "69093294026063119000",
+    "itemID": 30246,
+    "itemLink": "[Leggings of the Vanquished Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782672988,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 65,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782672993
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Emokniv-Spineshatter",
+    "checksum": "19950871031500643950",
+    "itemID": 30101,
+    "itemLink": "[Bloodsea Brigand's Vest]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673007,
+    "winnerClass": 4
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 27,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ien",
+        "priority": 1,
+        "time": 1782673012
+      },
+      {
+        "amount": 40,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Háegstrom",
+        "priority": 1,
+        "time": 1782673012
+      },
+      {
+        "amount": 72,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782673012
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Warrinn-Spineshatter",
+    "checksum": "36945031319599637650",
+    "itemID": 30022,
+    "itemLink": "[Pendant of the Perilous]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673025,
+    "winnerClass": 1
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 34,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782673032
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "10349313544102453861",
+    "itemID": 30023,
+    "itemLink": "[Totem of the Maelstrom]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673048,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782673071
+      },
+      {
+        "amount": 30,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782673072
+      },
+      {
+        "amount": 13,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782673073
+      },
+      {
+        "amount": 44,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673073
+      },
+      {
+        "amount": 78,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782673075
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Arkhaal-Spineshatter",
+    "checksum": "14897591863902211580",
+    "itemID": 30239,
+    "itemLink": "[Gloves of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673084,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782673071
+      },
+      {
+        "amount": 30,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782673072
+      },
+      {
+        "amount": 13,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782673073
+      },
+      {
+        "amount": 44,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673073
+      },
+      {
+        "amount": 78,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782673075
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vuny-Spineshatter",
+    "checksum": "20862079472847511972",
+    "itemID": 30239,
+    "itemLink": "[Gloves of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673086,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Arkhaal",
+        "priority": 1,
+        "time": 1782673071
+      },
+      {
+        "amount": 30,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782673072
+      },
+      {
+        "amount": 13,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782673073
+      },
+      {
+        "amount": 44,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673073
+      },
+      {
+        "amount": 78,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782673075
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "38016126914102453861",
+    "itemID": 30239,
+    "itemLink": "[Gloves of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673089,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 60,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bezzí",
+        "priority": 3,
+        "time": 1782673101
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bezzí-Spineshatter",
+    "checksum": "10919595733387623901",
+    "itemID": 30097,
+    "itemLink": "[Coral-Barbed Shoulderpads]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673109,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 80,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782673703
+      },
+      {
+        "amount": 85,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Háegstrom",
+        "priority": 1,
+        "time": 1782673703
+      },
+      {
+        "amount": 5,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Jwizzle",
+        "priority": 2,
+        "time": 1782673704
+      },
+      {
+        "amount": 72,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Rixpala",
+        "priority": 1,
+        "time": 1782673705
+      },
+      {
+        "amount": 64,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Jwizzle",
+        "priority": 2,
+        "time": 1782673705
+      },
+      {
+        "amount": 24,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bhr",
+        "priority": 1,
+        "time": 1782673705
+      },
+      {
+        "amount": 59,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782673706
+      },
+      {
+        "amount": 84,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673707
+      },
+      {
+        "amount": 96,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673707
+      },
+      {
+        "amount": 97,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bhr",
+        "priority": 1,
+        "time": 1782673708
+      },
+      {
+        "amount": 25,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ien",
+        "priority": 1,
+        "time": 1782673712
+      },
+      {
+        "amount": 32,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ien",
+        "priority": 1,
+        "time": 1782673713
+      },
+      {
+        "amount": 75,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ien",
+        "priority": 1,
+        "time": 1782673713
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "42587610264102453861",
+    "itemID": 30106,
+    "itemLink": "[Belt of One-Hundred Deaths]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673720,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 11,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Rixpala",
+        "priority": 1,
+        "time": 1782673734
+      },
+      {
+        "amount": 41,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bezzí",
+        "priority": 1,
+        "time": 1782673734
+      },
+      {
+        "amount": 42,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Shááya",
+        "priority": 2,
+        "time": 1782673734
+      },
+      {
+        "amount": 31,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782673736
+      },
+      {
+        "amount": 19,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673738
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Shááya-Spineshatter",
+    "checksum": "35786501131755346464",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673744,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 11,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Rixpala",
+        "priority": 1,
+        "time": 1782673734
+      },
+      {
+        "amount": 41,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bezzí",
+        "priority": 1,
+        "time": 1782673734
+      },
+      {
+        "amount": 42,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Shááya",
+        "priority": 2,
+        "time": 1782673734
+      },
+      {
+        "amount": 31,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshocktu",
+        "priority": 3,
+        "time": 1782673736
+      },
+      {
+        "amount": 19,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782673738
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bezzí-Spineshatter",
+    "checksum": "22604615423387623901",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673746,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 26,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Strungol",
+        "priority": 1,
+        "time": 1782673755
+      },
+      {
+        "amount": 76,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bezzí",
+        "priority": 3,
+        "time": 1782673759
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Strungol-Spineshatter",
+    "checksum": "28679961344026063119",
+    "itemID": 30110,
+    "itemLink": "[Coral Band of the Revived]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673767,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 52,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782673775
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Warrinn-Spineshatter",
+    "checksum": "18999722319599637650",
+    "itemID": 30243,
+    "itemLink": "[Helm of the Vanquished Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782673779,
+    "winnerClass": 1
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 16,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Ien",
+        "priority": 3,
+        "time": 1782675161
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ien-Spineshatter",
+    "checksum": "30455875832129743292",
+    "itemID": 30447,
+    "itemLink": "[Tome of Fiery Redemption]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782675175,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 101,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782675553
+      },
+      {
+        "amount": 76,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Emokniv",
+        "priority": 1,
+        "time": 1782675558
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vuny-Spineshatter",
+    "checksum": "36821370782847511972",
+    "itemID": 29949,
+    "itemLink": "[Arcanite Steam-Pistol]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782675566,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 77,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782676295
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Rixpala-Spineshatter",
+    "checksum": "39760746615143140660",
+    "itemID": 30028,
+    "itemLink": "[Seventh Ring of the Tirisfalen]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782676309,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 59,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1782676317
+      },
+      {
+        "amount": 12,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Kreddan",
+        "priority": 2,
+        "time": 1782676319
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Kreddan-Spineshatter",
+    "checksum": "38315814152868975877",
+    "itemID": 29925,
+    "itemLink": "[Phoenix-Wing Cloak]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782676330,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 4,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1782676948
+      },
+      {
+        "amount": 29,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Háegstrom",
+        "priority": 3,
+        "time": 1782676950
+      },
+      {
+        "amount": 21,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782676950
+      },
+      {
+        "amount": 47,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Vandals",
+        "priority": 3,
+        "time": 1782676951
+      },
+      {
+        "amount": 44,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Jwizzle",
+        "priority": 2,
+        "time": 1782676951
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "32321252382816222651",
+    "itemID": 30249,
+    "itemLink": "[Pauldrons of the Vanquished Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782676962,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 4,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1782676948
+      },
+      {
+        "amount": 29,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Háegstrom",
+        "priority": 3,
+        "time": 1782676950
+      },
+      {
+        "amount": 21,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782676950
+      },
+      {
+        "amount": 47,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Vandals",
+        "priority": 3,
+        "time": 1782676951
+      },
+      {
+        "amount": 44,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Jwizzle",
+        "priority": 2,
+        "time": 1782676951
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jwizzle-Spineshatter",
+    "checksum": "23117485141014774900",
+    "itemID": 30249,
+    "itemLink": "[Pauldrons of the Vanquished Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782676964,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 51,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Thorknight",
+        "priority": 1,
+        "time": 1782677842
+      },
+      {
+        "amount": 95,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Thorknight",
+        "priority": 1,
+        "time": 1782677843
+      },
+      {
+        "amount": 98,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Thorknight",
+        "priority": 1,
+        "time": 1782677844
+      },
+      {
+        "amount": 72,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Frnzy",
+        "priority": 1,
+        "time": 1782677845
+      },
+      {
+        "amount": 62,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bezzí",
+        "priority": 1,
+        "time": 1782677846
+      },
+      {
+        "amount": 58,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Jwizzle",
+        "priority": 1,
+        "time": 1782677850
+      },
+      {
+        "amount": 57,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ampersand",
+        "priority": 1,
+        "time": 1782677850
+      },
+      {
+        "amount": 2,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Dunderwho",
+        "priority": 2,
+        "time": 1782677852
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Thorknight-Spineshatter",
+    "checksum": "42136416813769252000",
+    "itemID": 29988,
+    "itemLink": "[The Nexus Key]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782677856,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 25,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782677885
+      },
+      {
+        "amount": 33,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bezzí",
+        "priority": 1,
+        "time": 1782677889
+      },
+      {
+        "amount": 69,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Kreddan",
+        "priority": 2,
+        "time": 1782677891
+      },
+      {
+        "amount": 59,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Kreddan",
+        "priority": 2,
+        "time": 1782677894
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Kreddan-Spineshatter",
+    "checksum": "37315280182868975877",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782677900,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 39,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ien",
+        "priority": 1,
+        "time": 1782677907
+      },
+      {
+        "amount": 73,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Bezzí",
+        "priority": 2,
+        "time": 1782677909
+      },
+      {
+        "amount": 49,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Longsunzhao",
+        "priority": 1,
+        "time": 1782677909
+      },
+      {
+        "amount": 92,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Strungol",
+        "priority": 1,
+        "time": 1782677909
+      },
+      {
+        "amount": 29,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Bacbac",
+        "priority": 1,
+        "time": 1782677911
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Strungol-Spineshatter",
+    "checksum": "32758261204026063119",
+    "itemID": 32405,
+    "itemLink": "[Verdant Sphere]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782677916,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 50,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshocktu",
+        "priority": 1,
+        "time": 1782677922
+      },
+      {
+        "amount": 78,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Háegstrom",
+        "priority": 2,
+        "time": 1782677932
+      },
+      {
+        "amount": 2,
+        "class": "rogue",
+        "classification": "OS",
+        "player": "Vuny",
+        "priority": 3,
+        "time": 1782677937
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Harkshocktu-Spineshatter",
+    "checksum": "20966271481014188971",
+    "itemID": 29996,
+    "itemLink": "[Rod of the Sun King]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782677940,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 94,
+        "class": "mage",
+        "classification": "MS",
+        "player": "Frnzy",
+        "priority": 2,
+        "time": 1782677953
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Frnzy-Spineshatter",
+    "checksum": "31144591261559324520",
+    "itemID": 29986,
+    "itemLink": "[Cowl of the Grand Engineer]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782677966,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 58,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782677973
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "15077488128162226510",
+    "itemID": 30237,
+    "itemLink": "[Chestguard of the Vanquished Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782677984,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 25,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bezzí",
+        "priority": 3,
+        "time": 1782677994
+      },
+      {
+        "amount": 35,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782677994
+      },
+      {
+        "amount": 40,
+        "class": "rogue",
+        "classification": "OS",
+        "player": "Vuny",
+        "priority": 3,
+        "time": 1782678001
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Vuny-Spineshatter",
+    "checksum": "34336910622847511972",
+    "itemID": 30248,
+    "itemLink": "[Pauldrons of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678009,
+    "winnerClass": 4
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 25,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bezzí",
+        "priority": 3,
+        "time": 1782677994
+      },
+      {
+        "amount": 35,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Rixpala",
+        "priority": 3,
+        "time": 1782677994
+      },
+      {
+        "amount": 40,
+        "class": "rogue",
+        "classification": "OS",
+        "player": "Vuny",
+        "priority": 3,
+        "time": 1782678001
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Rixpala-Spineshatter",
+    "checksum": "24890531815143140660",
+    "itemID": 30248,
+    "itemLink": "[Pauldrons of the Vanquished Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678018,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 63,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Háegstrom",
+        "priority": 3,
+        "time": 1782678048
+      },
+      {
+        "amount": 35,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1782678050
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Háegstrom-Spineshatter",
+    "checksum": "13550799282790123839",
+    "itemID": 30028,
+    "itemLink": "[Seventh Ring of the Tirisfalen]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678058,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 8,
+        "class": "paladin",
+        "classification": "BiS",
+        "player": "Ampersand",
+        "priority": 1,
+        "time": 1782678066
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Ampersand-Spineshatter",
+    "checksum": "19553074972654888458",
+    "itemID": 29962,
+    "itemLink": "[Heartrazor]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678076,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "83254069437600635920",
+    "itemID": 29977,
+    "itemLink": "[Star-Soul Breeches]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678099,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 48,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Frnzy",
+        "priority": 1,
+        "time": 1782678108
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Frnzy-Spineshatter",
+    "checksum": "36916774891559324520",
+    "itemID": 30238,
+    "itemLink": "[Chestguard of the Vanquished Hero]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678119,
+    "winnerClass": 8
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 52,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Bacbac",
+        "priority": 2,
+        "time": 1782678134
+      },
+      {
+        "amount": 30,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Minthu",
+        "priority": 2,
+        "time": 1782678138
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Bacbac-Spineshatter",
+    "checksum": "18907536698162411570",
+    "itemID": 29951,
+    "itemLink": "[Star-Strider Boots]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678146,
+    "winnerClass": 3
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 74,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Thinkbig",
+        "priority": 3,
+        "time": 1782678847
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Thinkbig-Spineshatter",
+    "checksum": "25180490197468618500",
+    "itemID": 29764,
+    "itemLink": "[Pauldrons of the Fallen Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678860,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 17,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Jerrpie",
+        "priority": 2,
+        "time": 1782678870
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jerrpie-Spineshatter",
+    "checksum": "23867741042634383752",
+    "itemID": 28800,
+    "itemLink": "[Hammer of the Naaru]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678881,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "38084424363760063592",
+    "itemID": 29762,
+    "itemLink": "[Pauldrons of the Fallen Hero]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678908,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "97127936237600635920",
+    "itemID": 28810,
+    "itemLink": "[Windshear Boots]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678938,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 86,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Jerrpie",
+        "priority": 2,
+        "time": 1782678947
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Jerrpie-Spineshatter",
+    "checksum": "48777142263438375200",
+    "itemID": 29766,
+    "itemLink": "[Leggings of the Fallen Champion]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678958,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "72229838837600635920",
+    "itemID": 29765,
+    "itemLink": "[Leggings of the Fallen Hero]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678976,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "36492071013760063592",
+    "itemID": 28824,
+    "itemLink": "[Gauntlets of Martial Perfection]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782678999,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 46,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Thinkbig",
+        "priority": 3,
+        "time": 1782679008
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwizzle-Spineshatter",
+    "awardedTo": "Thinkbig-Spineshatter",
+    "checksum": "26955980821974686185",
+    "itemID": 29767,
+    "itemLink": "[Leggings of the Fallen Defender]",
+    "received": true,
+    "softresID": "pdh2ux",
+    "timestamp": 1782679021,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 65,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782930994
+      },
+      {
+        "amount": 42,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782930994
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "31857913671698757681",
+    "itemID": 30049,
+    "itemLink": "[Fathomstone]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782931008,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 90,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782931318
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Gloripally-Spineshatter",
+    "checksum": "13704869112009079440",
+    "itemID": 33054,
+    "itemLink": "[The Seal of Danzalar]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782931322,
+    "winnerClass": 2
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "40246719223137834784",
+    "itemID": 30065,
+    "itemLink": "[Glowing Breastplate of Truth]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782931403,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 26,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Truckie",
+        "priority": 3,
+        "time": 1782931416
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Truckie-Spineshatter",
+    "checksum": "36354785311597618262",
+    "itemID": 30062,
+    "itemLink": "[Grove-Bands of Remulos]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782931428,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 86,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshock",
+        "priority": 3,
+        "time": 1782932012
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Harkshock-Spineshatter",
+    "checksum": "10892588337415067080",
+    "itemID": 30620,
+    "itemLink": "[Spyglass of the Hidden Fleet]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782932020,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "86661887313783478400",
+    "itemID": 30629,
+    "itemLink": "[Scarab of Displacement]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782932910,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Mintw",
+        "priority": 2,
+        "time": 1782932983
+      },
+      {
+        "amount": 49,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Allgasnbrake",
+        "priority": 3,
+        "time": 1782932990
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Mintw-Spineshatter",
+    "checksum": "15340419482085659005",
+    "itemID": 30025,
+    "itemLink": "[Serpentshrine Shuriken]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782932995,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782934017
+      },
+      {
+        "amount": 77,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Mintw",
+        "priority": 1,
+        "time": 1782934018
+      },
+      {
+        "amount": 70,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782934027
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Mintw-Spineshatter",
+    "checksum": "39518556392085659005",
+    "itemID": 30082,
+    "itemLink": "[Talon of Azshara]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934029,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "53023373331378347840",
+    "itemID": 30084,
+    "itemLink": "[Pauldrons of the Argent Sentinel]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934043,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 81,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Bhr",
+        "priority": 2,
+        "time": 1782934048
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "17266950033920932947",
+    "itemID": 30008,
+    "itemLink": "[Pendant of the Lost Ages]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934052,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 78,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782934065
+      },
+      {
+        "amount": 44,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782934068
+      },
+      {
+        "amount": 8,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Truckie",
+        "priority": 2,
+        "time": 1782934069
+      },
+      {
+        "amount": 95,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782934069
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Truckie-Spineshatter",
+    "checksum": "36174301331597618262",
+    "itemID": 30245,
+    "itemLink": "[Leggings of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934078,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 78,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782934065
+      },
+      {
+        "amount": 44,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782934068
+      },
+      {
+        "amount": 8,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Truckie",
+        "priority": 2,
+        "time": 1782934069
+      },
+      {
+        "amount": 95,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782934069
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "26678485143001992759",
+    "itemID": 30245,
+    "itemLink": "[Leggings of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934079,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 78,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782934065
+      },
+      {
+        "amount": 44,
+        "class": "paladin",
+        "classification": "OS",
+        "player": "Gloripally",
+        "priority": 3,
+        "time": 1782934068
+      },
+      {
+        "amount": 8,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Truckie",
+        "priority": 2,
+        "time": 1782934069
+      },
+      {
+        "amount": 95,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782934069
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "26787244173920932947",
+    "itemID": 30245,
+    "itemLink": "[Leggings of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934081,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 19,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Dogsitter",
+        "priority": 3,
+        "time": 1782934097
+      },
+      {
+        "amount": 32,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Orgknight",
+        "priority": 3,
+        "time": 1782934100
+      },
+      {
+        "amount": 56,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshock",
+        "priority": 3,
+        "time": 1782934100
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dogsitter-Spineshatter",
+    "checksum": "17938906483152628907",
+    "itemID": 30090,
+    "itemLink": "[World Breaker]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934114,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "29886626603137834784",
+    "itemID": 30097,
+    "itemLink": "[Coral-Barbed Shoulderpads]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934154,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 96,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Jerrsha",
+        "priority": 3,
+        "time": 1782934139
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "16413965843001992759",
+    "itemID": 30097,
+    "itemLink": "[Coral-Barbed Shoulderpads]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934157,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 49,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782934167
+      },
+      {
+        "amount": 40,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782934174
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Plantseed-Spineshatter",
+    "checksum": "47107829211577071150",
+    "itemID": 30241,
+    "itemLink": "[Gloves of the Vanquished Hero]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934182,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 49,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Plantseed",
+        "priority": 3,
+        "time": 1782934167
+      },
+      {
+        "amount": 40,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782934174
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "41711474891698757681",
+    "itemID": 30241,
+    "itemLink": "[Gloves of the Vanquished Hero]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934184,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 87,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshock",
+        "priority": 3,
+        "time": 1782934200
+      },
+      {
+        "amount": 16,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782934204
+      },
+      {
+        "amount": 70,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782934209
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "13198474213001992759",
+    "itemID": 30239,
+    "itemLink": "[Gloves of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934212,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 64,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Mintw",
+        "priority": 1,
+        "time": 1782934911
+      },
+      {
+        "amount": 65,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782934912
+      },
+      {
+        "amount": 84,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782934912
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Warrinn-Spineshatter",
+    "checksum": "17301020391826201577",
+    "itemID": 30105,
+    "itemLink": "[Serpent Spine Longbow]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934943,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 64,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Mintw",
+        "priority": 1,
+        "time": 1782934911
+      },
+      {
+        "amount": 65,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782934912
+      },
+      {
+        "amount": 84,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782934912
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Allgasnbrake-Spineshatter",
+    "checksum": "27741317678208352510",
+    "itemID": 30105,
+    "itemLink": "[Serpent Spine Longbow]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934958,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 61,
+        "class": "shaman",
+        "classification": "MS",
+        "player": "Jerrsha",
+        "priority": 2,
+        "time": 1782934970
+      },
+      {
+        "amount": 14,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782934973
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "23127192930019927590",
+    "itemID": 30242,
+    "itemLink": "[Helm of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782934978,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 64,
+        "class": "priest",
+        "classification": "OS",
+        "player": "Ricketsia",
+        "priority": 3,
+        "time": 1782935004
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Ricketsia-Spineshatter",
+    "checksum": "62941544226347017370",
+    "itemID": 30108,
+    "itemLink": "[Lightfathom Scepter]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782935014,
+    "winnerClass": 5
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 96,
+        "class": "warrior",
+        "classification": "OS",
+        "player": "Warrinn",
+        "priority": 3,
+        "time": 1782935333
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Warrinn-Spineshatter",
+    "checksum": "42859927321826201577",
+    "itemID": 30243,
+    "itemLink": "[Helm of the Vanquished Defender]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782935344,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 43,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1782936346
+      },
+      {
+        "amount": 84,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Dogsitter",
+        "priority": 1,
+        "time": 1782936350
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Dogsitter-Spineshatter",
+    "checksum": "40617369493152628907",
+    "itemID": 32944,
+    "itemLink": "[Talon of the Phoenix]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782936353,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "10809109193137834784",
+    "itemID": 30026,
+    "itemLink": "[Bands of the Celestial Archer]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782937500,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "29742482503137834784",
+    "itemID": 29921,
+    "itemLink": "[Fire Crest Breastplate]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782938011,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 68,
+        "class": "paladin",
+        "classification": "MS",
+        "player": "Jwhynot",
+        "priority": 2,
+        "time": 1782938016
+      },
+      {
+        "amount": 69,
+        "class": "druid",
+        "classification": "OS",
+        "player": "Orgknight",
+        "priority": 3,
+        "time": 1782938027
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jwhynot-Spineshatter",
+    "checksum": "50955420941717264890",
+    "itemID": 29925,
+    "itemLink": "[Phoenix-Wing Cloak]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782938031,
+    "winnerClass": 2
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 4,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782938492
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "31193167616987576810",
+    "itemID": 30250,
+    "itemLink": "[Pauldrons of the Vanquished Hero]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782938501,
+    "winnerClass": 9
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 65,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782938527
+      },
+      {
+        "amount": 49,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Dogsitter",
+        "priority": 3,
+        "time": 1782938529
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "36317932253920932947",
+    "itemID": 30248,
+    "itemLink": "[Pauldrons of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782938534,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 6,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Mintw",
+        "priority": 1,
+        "time": 1782939003
+      },
+      {
+        "amount": 16,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782939003
+      },
+      {
+        "amount": 74,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782939005
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Allgasnbrake-Spineshatter",
+    "checksum": "18968369628208352510",
+    "itemID": 30249,
+    "itemLink": "[Pauldrons of the Vanquished Defender]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939013,
+    "winnerClass": 1
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "|de|",
+    "checksum": "31665594063137834784",
+    "itemID": 29983,
+    "itemLink": "[Fel-Steel Warhelm]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939034,
+    "winnerClass": 5
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 63,
+        "class": "druid",
+        "classification": "MS",
+        "player": "Orgknight",
+        "priority": 2,
+        "time": 1782939041
+      },
+      {
+        "amount": 93,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1782939043
+      },
+      {
+        "amount": 44,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Bhr",
+        "priority": 1,
+        "time": 1782939045
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Orgknight-Spineshatter",
+    "checksum": "29197535243514093888",
+    "itemID": 30302,
+    "itemLink": "[Pattern: Belt of Deep Shadow]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939054,
+    "winnerClass": 11
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 65,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Harkshock",
+        "priority": 3,
+        "time": 1782939065
+      },
+      {
+        "amount": 96,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Bhr",
+        "priority": 3,
+        "time": 1782939072
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bhr-Spineshatter",
+    "checksum": "25521409383920932947",
+    "itemID": 29976,
+    "itemLink": "[Worldstorm Gauntlets]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939074,
+    "winnerClass": 7
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 18,
+        "class": "warlock",
+        "classification": "OS",
+        "player": "Haegstrom",
+        "priority": 3,
+        "time": 1782939082
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Haegstrom-Spineshatter",
+    "checksum": "26516220921698757681",
+    "itemID": 30449,
+    "itemLink": "[Void Star Talisman]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939095,
+    "winnerClass": 9
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 91,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Wargulh",
+        "priority": 2,
+        "time": 1782939124
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Wargulh-Spineshatter",
+    "checksum": "21227455771403185904",
+    "itemID": 29951,
+    "itemLink": "[Star-Strider Boots]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939132,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 32,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Haegstrom",
+        "priority": 1,
+        "time": 1782939140
+      },
+      {
+        "amount": 3,
+        "class": "warlock",
+        "classification": "MS",
+        "player": "Plantseed",
+        "priority": 2,
+        "time": 1782939140
+      },
+      {
+        "amount": 89,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Wargulh",
+        "priority": 1,
+        "time": 1782939140
+      },
+      {
+        "amount": 4,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782939141
+      },
+      {
+        "amount": 85,
+        "class": "warlock",
+        "classification": "BiS",
+        "player": "Plantseed",
+        "priority": 1,
+        "time": 1782939141
+      },
+      {
+        "amount": 3,
+        "class": "hunter",
+        "classification": "BiS",
+        "player": "Glazzxa",
+        "priority": 1,
+        "time": 1782939145
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Wargulh-Spineshatter",
+    "checksum": "23757642201403185904",
+    "itemID": 32405,
+    "itemLink": "[Verdant Sphere]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939156,
+    "winnerClass": 3
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 7,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Vuny",
+        "priority": 1,
+        "time": 1782939165
+      },
+      {
+        "amount": 45,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782939166
+      },
+      {
+        "amount": 71,
+        "class": "rogue",
+        "classification": "BiS",
+        "player": "Rixr",
+        "priority": 1,
+        "time": 1782939166
+      },
+      {
+        "amount": 74,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Harkshock",
+        "priority": 1,
+        "time": 1782939166
+      },
+      {
+        "amount": 89,
+        "class": "warrior",
+        "classification": "MS",
+        "player": "Allgasnbrake",
+        "priority": 2,
+        "time": 1782939168
+      },
+      {
+        "amount": 89,
+        "class": "hunter",
+        "classification": "MS",
+        "player": "Wargulh",
+        "priority": 2,
+        "time": 1782939169
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Allgasnbrake-Spineshatter",
+    "checksum": "35620331758208352510",
+    "itemID": 29997,
+    "itemLink": "[Band of the Ranger-General]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939177,
+    "winnerClass": 1
+  },
+  {
+    "OS": true,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 77,
+        "class": "shaman",
+        "classification": "OS",
+        "player": "Jerrsha",
+        "priority": 3,
+        "time": 1782939194
+      }
+    ],
+    "SR": false,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "23511461703001992759",
+    "itemID": 30236,
+    "itemLink": "[Chestguard of the Vanquished Champion]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939203,
+    "winnerClass": 7
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 12,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Bulldorff",
+        "priority": 1,
+        "time": 1782939213
+      },
+      {
+        "amount": 98,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Bulldorff",
+        "priority": 1,
+        "time": 1782939214
+      },
+      {
+        "amount": 20,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782939214
+      },
+      {
+        "amount": 12,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782939214
+      },
+      {
+        "amount": 55,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782939216
+      },
+      {
+        "amount": 41,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Mintw",
+        "priority": 1,
+        "time": 1782939216
+      },
+      {
+        "amount": 65,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782939217
+      },
+      {
+        "amount": 35,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782939218
+      },
+      {
+        "amount": 53,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782939218
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Bulldorff-Spineshatter",
+    "checksum": "27573754762593704093",
+    "itemID": 30237,
+    "itemLink": "[Chestguard of the Vanquished Defender]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939228,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 12,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Bulldorff",
+        "priority": 1,
+        "time": 1782939213
+      },
+      {
+        "amount": 98,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Bulldorff",
+        "priority": 1,
+        "time": 1782939214
+      },
+      {
+        "amount": 20,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Warrinn",
+        "priority": 1,
+        "time": 1782939214
+      },
+      {
+        "amount": 12,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782939214
+      },
+      {
+        "amount": 55,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782939216
+      },
+      {
+        "amount": 41,
+        "class": "warrior",
+        "classification": "BiS",
+        "player": "Mintw",
+        "priority": 1,
+        "time": 1782939216
+      },
+      {
+        "amount": 65,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782939217
+      },
+      {
+        "amount": 35,
+        "class": "priest",
+        "classification": "BiS",
+        "player": "Ricketsia",
+        "priority": 1,
+        "time": 1782939218
+      },
+      {
+        "amount": 53,
+        "class": "druid",
+        "classification": "BiS",
+        "player": "Orgknight",
+        "priority": 1,
+        "time": 1782939218
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Orgknight-Spineshatter",
+    "checksum": "20137749643514093888",
+    "itemID": 30237,
+    "itemLink": "[Chestguard of the Vanquished Defender]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939230,
+    "winnerClass": 11
+  },
+  {
+    "OS": false,
+    "PL": false,
+    "Rolls": [
+      {
+        "amount": 9,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Truckie",
+        "priority": 1,
+        "time": 1782939236
+      },
+      {
+        "amount": 72,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Beleif",
+        "priority": 1,
+        "time": 1782939236
+      },
+      {
+        "amount": 99,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Jerrsha",
+        "priority": 1,
+        "time": 1782939238
+      },
+      {
+        "amount": 50,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Beleif",
+        "priority": 1,
+        "time": 1782939241
+      },
+      {
+        "amount": 90,
+        "class": "shaman",
+        "classification": "BiS",
+        "player": "Jerrsha",
+        "priority": 1,
+        "time": 1782939243
+      },
+      {
+        "amount": 11,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Frnzy",
+        "priority": 1,
+        "time": 1782939243
+      },
+      {
+        "amount": 30,
+        "class": "mage",
+        "classification": "BiS",
+        "player": "Beleif",
+        "priority": 1,
+        "time": 1782939245
+      }
+    ],
+    "SR": true,
+    "TMB": false,
+    "WL": false,
+    "awardedBy": "Jwhynot-Spineshatter",
+    "awardedTo": "Jerrsha-Spineshatter",
+    "checksum": "24419997083001992759",
+    "itemID": 29988,
+    "itemLink": "[The Nexus Key]",
+    "received": true,
+    "softresID": "p7xvj6",
+    "timestamp": 1782939256,
+    "winnerClass": 7
+  }
+]
